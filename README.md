@@ -1,75 +1,86 @@
-# Sistema de Agendamento e Controle de Serviços para Salão de Beleza
+Sistema de Agendamento e Análise de Dados para o Estúdio de Beleza RM
 
-## Sobre o projeto
+Sobre o Projeto
 
-Este projeto foi desenvolvido como parte do Projeto Integrado do curso de Análise e Desenvolvimento de Sistemas da UNIFEOB.
+Este projeto foi desenvolvido como parte do Projeto Integrado (PI) do curso de Análise e Desenvolvimento de Sistemas da UNIFEOB.
 
-A proposta é desenvolver um sistema simples para auxiliar no cadastro de clientes, serviços e agendamentos de um salão de beleza. O sistema funciona pelo terminal e permite organizar os principais dados relacionados aos atendimentos.
+O objetivo é aprimorar um sistema de agendamento para o Estúdio de Beleza RM, integrando a linguagem Java com o banco de dados MySQL e utilizando o Power BI para apresentar informações por meio de um dashboard.
 
-## Funcionalidades
+O sistema permite organizar os dados de clientes, serviços e agendamentos, enquanto a integração com o banco de dados possibilita armazenar e consultar essas informações de forma estruturada.
 
-O sistema possui as seguintes funções:
+Funcionalidades e Recursos
 
-- Cadastro de clientes;
-- Cadastro de serviços;
-- Realização de agendamentos;
-- Listagem de clientes;
-- Listagem de serviços;
-- Listagem de agendamentos;
-- Cancelamento de agendamentos;
-- Verificação de horários já ocupados;
-- Consulta de horários disponíveis.
+- Cadastro e gerenciamento de clientes.
+- Cadastro e gerenciamento de serviços.
+- Registro e consulta de agendamentos.
+- Armazenamento dos dados em banco de dados MySQL.
+- Integração entre Java e MySQL por meio de JDBC.
+- Modelagem conceitual, lógica e física do banco de dados.
+- Consulta de dados por meio de comandos SQL.
+- Visualização de indicadores e gráficos no Power BI.
 
-O sistema também impede que dois agendamentos sejam realizados para a mesma data e horário.
-
-## Tecnologias utilizadas
+Tecnologias Utilizadas
 
 - Java
+- MySQL 8.0
+- MySQL Workbench
+- JDBC
+- SQL
+- Microsoft Power BI
+- diagrams.net (draw.io)
 - IntelliJ IDEA
-- Programação Orientada a Objetos
-- Lógica de Programação
 
-## Conceitos utilizados
+Banco de Dados
 
-Durante o desenvolvimento foram utilizados conceitos trabalhados nas disciplinas do Projeto Integrado, como:
+O banco de dados utilizado no projeto é o "PI_Salao", composto por três tabelas principais:
 
-- Variáveis e tipos de dados;
-- Estruturas condicionais;
-- Estruturas de repetição;
-- Métodos;
-- Classes e objetos;
-- Encapsulamento;
-- Herança;
-- Polimorfismo;
-- Listas para armazenamento dos dados.
+- Clientes: armazena informações dos clientes.
+- Servicos: armazena os serviços oferecidos, seus preços e durações.
+- Agendamentos: registra os agendamentos, relacionando clientes e serviços.
 
-## Estrutura do projeto
+Também foi criada uma consulta em formato de view para reunir informações das três tabelas e facilitar a utilização dos dados no Power BI.
 
-O projeto é dividido nas seguintes classes:
+Modelagem de Dados
 
-*Pessoa:* contém os dados básicos de uma pessoa, como nome e telefone.
+O projeto apresenta os três níveis de modelagem do banco de dados:
 
-*Cliente:* representa os clientes do salão e utiliza herança da classe Pessoa.
+- Modelo conceitual;
+- Modelo lógico;
+- Modelo físico.
 
-*Servico:* armazena informações dos serviços, como nome, preço e duração.
+Os arquivos dos modelos estão disponíveis neste repositório em formatos PDF e editáveis.
 
-*Agendamento:* relaciona um cliente a um serviço, juntamente com a data e o horário.
+Dashboard no Power BI
 
-*SistemaAgendamento:* concentra as operações de cadastro, consulta, listagem, cancelamento e controle dos agendamentos.
+Foi desenvolvido um dashboard para apresentar indicadores relacionados aos agendamentos e aos valores dos serviços agendados.
 
-*Main:* contém o menu principal e a interação com o usuário.
+O painel apresenta:
 
-## Funcionamento
+- Quantidade total de agendamentos;
+- Valor total simulado dos serviços agendados;
+- Quantidade de agendamentos por serviço;
+- Valores dos serviços agendados por categoria.
 
-Ao iniciar o programa, é apresentado um menu com as opções disponíveis. O usuário pode cadastrar clientes e serviços e, depois, utilizar essas informações para realizar os agendamentos.
+Observação: os dados utilizados no dashboard são fictícios e foram criados exclusivamente para fins acadêmicos. Os valores apresentados representam uma simulação, não o faturamento real do estabelecimento.
 
-Os dados são armazenados durante a execução do programa. O sistema verifica se o horário escolhido já está ocupado antes de realizar um novo agendamento.
+Arquivos do Projeto
 
-## Objetivo
+O repositório contém:
 
-O objetivo do projeto é aplicar na prática os conceitos de Lógica de Programação e Programação Orientada a Objetos na criação de uma solução simples para uma situação relacionada à organização de atendimentos em um salão de beleza.
+- Código-fonte Java;
+- Script SQL do banco de dados;
+- Arquivos dos modelos conceitual, lógico e físico;
+- Dashboard desenvolvido no Power BI (".pbix").
 
-## Estudante
+Objetivo Acadêmico
 
-*Nome:* Dauana Silva Silvério do Rosário  
-*RA:* 26001615
+O projeto tem como finalidade aplicar conhecimentos de programação, orientação a objetos, banco de dados relacionais, modelagem de dados, linguagem SQL e Business Intelligence, desenvolvendo uma solução que contribua para a organização das informações de um salão de beleza.
+
+Identificação
+
+Instituição: UNIFEOB
+Curso: Análise e Desenvolvimento de Sistemas
+Projeto: Projeto Integrado (PI)
+Aluna: Dauana Silva Silvério do Rosário
+RA: 26001615
+Estabelecimento beneficiário: Estúdio de Beleza RM
